@@ -1,4 +1,4 @@
-#include "main.h"
+﻿#include "main.h"
 #include "stm32f1xx.h"
 #include "config.h"
 #include "debug.h"
