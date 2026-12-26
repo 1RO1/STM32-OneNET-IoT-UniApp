@@ -1,0 +1,31 @@
+# Keil MDK build outputs
+**/Objects/
+**/Listings/
+**/DebugConfig/
+**/RTE/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.htm
+*.lnp
+*.dep
+*.lst
+*.log
+*.bak
+*.uvoptx
+*.uvguix.*
+.mxproject
+.vscode/
+
+# Uni-App build outputs
+App_UniApp/unpackage/
+App_UniApp/.hbuilderx/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
